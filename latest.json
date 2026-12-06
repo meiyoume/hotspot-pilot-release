@@ -1,8 +1,8 @@
 {
-    "version": "2.0.4",
-    "url": "https://github.com/meiyoume/hotspot-pilot-release/releases/download/v2.0.4/HotspotPilot-2.0.4-Win10-Win11-x64.zip",
-    "sha256": "aeb4494ac537719381b129ed6d8fc949a7c6b22b3c7792ddba9f5d5c116835f6",
-    "size": 4560627,
-    "notes": "v2.0.4 让自动更新真正可用：清单改由公开仓提供，主地址走 jsDelivr CDN、备用 GitHub Raw，两个并发去取，大陆无代理也能查到。\n\n修复两处会让程序起不来的问题：内嵌驱动在同级文件已存在时不再重复释放（正常解压包运行期零写入）；更新清单里的版本号 3.0.0 不再被误判成无效。\n\n从 v1 升上来的用户：首次启动会自动接管旧版加密保存的节点，不用重新导入。旧版的 mihomo 内核与 TUN 设置不再使用，留下的旧文件不影响运行。\n\n本 zip 含 exe、WinDivert 驱动、节点包生成工具和使用说明。",
+    "version": "2.0.5",
+    "url": "https://github.com/meiyoume/hotspot-pilot-release/releases/download/v2.0.5/HotspotPilot-2.0.5-Win10-Win11-x64.zip",
+    "sha256": "6e1d8136029d5b6a3a1fb8fd9eed8385f1b09b92953f0475ebdfb990007c1a8d",
+    "size": 4562407,
+    "notes": "v2.0.5 修掉「检查更新」始终报错的问题。\n\n上一轮本地演练把测试地址写进了真实配置，导致每次点「检查更新」都失败，界面还会露出英文原始报错。现在启动时会自动识别并清除指向本机的更新地址、恢复为官方源并立即写回磁盘；网络错误统一翻译成中文提示。\n\n如需在本机做离线演练，设置环境变量 HP_ALLOW_LOCAL_UPDATE=1 即可保留本地镜像。",
     "mandatory": false
 }
