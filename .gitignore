@@ -1,0 +1,11 @@
+# Binaries belong in Releases, never in the tree.
+*.exe
+*.dll
+*.sys
+*.zip
+*.7z
+*.rar
+node.dat
+*.log
+*.pdb
+*.bak

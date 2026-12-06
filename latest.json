@@ -1,0 +1,8 @@
+{
+    "version": "2.0.4",
+    "url": "https://github.com/meiyoume/hotspot-pilot-release/releases/download/v2.0.4/HotspotPilot-2.0.4-Win10-Win11-x64.zip",
+    "sha256": "aeb4494ac537719381b129ed6d8fc949a7c6b22b3c7792ddba9f5d5c116835f6",
+    "size": 4560627,
+    "notes": "v2.0.4 让自动更新真正可用：清单改由公开仓提供，主地址走 jsDelivr CDN、备用 GitHub Raw，两个并发去取，大陆无代理也能查到。\n\n修复两处会让程序起不来的问题：内嵌驱动在同级文件已存在时不再重复释放（正常解压包运行期零写入）；更新清单里的版本号 3.0.0 不再被误判成无效。\n\n从 v1 升上来的用户：首次启动会自动接管旧版加密保存的节点，不用重新导入。旧版的 mihomo 内核与 TUN 设置不再使用，留下的旧文件不影响运行。\n\n本 zip 含 exe、WinDivert 驱动、节点包生成工具和使用说明。",
+    "mandatory": false
+}
